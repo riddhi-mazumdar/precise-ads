@@ -1,0 +1,169 @@
+[
+  {
+    "metricName": "Traffic",
+    "information": [
+      {
+        "totalSessionCount": "72",
+        "totalBotSessionCount": "5",
+        "Url": "https://www.northfield.example/",
+        "Campaign": "MBA_Placements_Meta"
+      },
+      {
+        "totalSessionCount": "24",
+        "totalBotSessionCount": "1",
+        "Url": "https://www.northfield.example/mba",
+        "Campaign": "MBA_Placements_Meta"
+      },
+      {
+        "totalSessionCount": "84",
+        "totalBotSessionCount": "2",
+        "Url": "https://www.northfield.example/placements",
+        "Campaign": "MBA_Placements_Meta"
+      },
+      {
+        "totalSessionCount": "30",
+        "totalBotSessionCount": "0",
+        "Url": "https://www.northfield.example/alumni",
+        "Campaign": "MBA_Placements_Meta"
+      },
+      {
+        "totalSessionCount": "14",
+        "totalBotSessionCount": "0",
+        "Url": "https://www.northfield.example/mba/fees",
+        "Campaign": "MBA_Placements_Meta"
+      },
+      {
+        "totalSessionCount": "118",
+        "totalBotSessionCount": "9",
+        "Url": "https://www.northfield.example/",
+        "Campaign": "Compare_BSchools_Meta"
+      },
+      {
+        "totalSessionCount": "48",
+        "totalBotSessionCount": "2",
+        "Url": "https://www.northfield.example/blog/top-mba-colleges-delhi",
+        "Campaign": "Compare_BSchools_Meta"
+      },
+      {
+        "totalSessionCount": "70",
+        "totalBotSessionCount": "1",
+        "Url": "https://www.northfield.example/rankings",
+        "Campaign": "Compare_BSchools_Meta"
+      },
+      {
+        "totalSessionCount": "58",
+        "totalBotSessionCount": "0",
+        "Url": "https://www.northfield.example/compare",
+        "Campaign": "Compare_BSchools_Meta"
+      },
+      {
+        "totalSessionCount": "26",
+        "totalBotSessionCount": "0",
+        "Url": "https://www.northfield.example/mba/fees",
+        "Campaign": "Compare_BSchools_Meta"
+      },
+      {
+        "totalSessionCount": "64",
+        "totalBotSessionCount": "6",
+        "Url": "https://www.northfield.example/",
+        "Campaign": "Hostel_Campus_Insta"
+      },
+      {
+        "totalSessionCount": "46",
+        "totalBotSessionCount": "1",
+        "Url": "https://www.northfield.example/gallery",
+        "Campaign": "Hostel_Campus_Insta"
+      },
+      {
+        "totalSessionCount": "30",
+        "totalBotSessionCount": "0",
+        "Url": "https://www.northfield.example/campus-life",
+        "Campaign": "Hostel_Campus_Insta"
+      },
+      {
+        "totalSessionCount": "24",
+        "totalBotSessionCount": "0",
+        "Url": "https://www.northfield.example/hostel",
+        "Campaign": "Hostel_Campus_Insta"
+      },
+      {
+        "totalSessionCount": "40",
+        "totalBotSessionCount": "0",
+        "Url": "https://www.northfield.example/bba/fees",
+        "Campaign": "Hostel_Campus_Insta"
+      },
+      {
+        "totalSessionCount": "112",
+        "totalBotSessionCount": "1",
+        "Url": "https://www.northfield.example/scholarships",
+        "Campaign": "Scholarship_Search_Google"
+      },
+      {
+        "totalSessionCount": "62",
+        "totalBotSessionCount": "0",
+        "Url": "https://www.northfield.example/mba/fees",
+        "Campaign": "Scholarship_Search_Google"
+      },
+      {
+        "totalSessionCount": "42",
+        "totalBotSessionCount": "6",
+        "Url": "https://www.northfield.example/",
+        "Campaign": "Scholarship_Search_Google"
+      },
+      {
+        "totalSessionCount": "20",
+        "totalBotSessionCount": "0",
+        "Url": "https://www.northfield.example/emi",
+        "Campaign": "Scholarship_Search_Google"
+      },
+      {
+        "totalSessionCount": "52",
+        "totalBotSessionCount": "0",
+        "Url": "https://www.northfield.example/eligibility",
+        "Campaign": "Eligibility_Check_Google"
+      },
+      {
+        "totalSessionCount": "26",
+        "totalBotSessionCount": "0",
+        "Url": "https://www.northfield.example/admission-criteria",
+        "Campaign": "Eligibility_Check_Google"
+      },
+      {
+        "totalSessionCount": "44",
+        "totalBotSessionCount": "3",
+        "Url": "https://www.northfield.example/",
+        "Campaign": "Eligibility_Check_Google"
+      },
+      {
+        "totalSessionCount": "12",
+        "totalBotSessionCount": "0",
+        "Url": "https://www.northfield.example/entrance",
+        "Campaign": "Eligibility_Check_Google"
+      },
+      {
+        "totalSessionCount": "68",
+        "totalBotSessionCount": "2",
+        "Url": "https://www.northfield.example/executive-mba",
+        "Campaign": "EMBA_Professionals_LinkedIn"
+      },
+      {
+        "totalSessionCount": "38",
+        "totalBotSessionCount": "0",
+        "Url": "https://www.northfield.example/executive-mba/fees",
+        "Campaign": "EMBA_Professionals_LinkedIn"
+      },
+      {
+        "totalSessionCount": "18",
+        "totalBotSessionCount": "0",
+        "Url": "https://www.northfield.example/placements",
+        "Campaign": "EMBA_Professionals_LinkedIn"
+      },
+      {
+        "totalSessionCount": "210",
+        "totalBotSessionCount": "14",
+        "Url": "https://www.northfield.example/",
+        "Campaign": "(not set)"
+      }
+    ]
+  }
+]
