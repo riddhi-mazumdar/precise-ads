@@ -2,7 +2,7 @@
 
 **Find the money leak. Warm the leads.** A five-step, consent-first tool for admissions marketing teams in Indian private higher education and edtech.
 
-**Live tool:** https://riddhi-mazumdar.github.io/precise-ads-mba-major-project/
+**Live tool:** https://riddhi-mazumdar.github.io/precise-ads/
 
 Demo data is loaded at every step, so you can click through the whole tool before connecting anything of your own.
 
@@ -54,4 +54,4 @@ This is a research prototype. The leak is an estimate, because Clarity reports t
 
 ## Background
 
-Research prototype. It grew out of an MBA major project at the Department of Management Studies, IIT Delhi (Riddhi Mazumdar, supervised by Prof. Biswajita Parida). An earlier version was reviewed by six admissions marketing practitioners. This version responds to their feedback: it shows its working, connects to the ad platforms institutions already use, and adds consent, age routing and human sign-off.
+Research prototype by Riddhi Mazumdar. The first version was built at the Department of Management Studies, IIT Delhi, under the supervision of Prof. Biswajita Parida, and is kept at [`mba-version.html`](mba-version.html). An earlier version was reviewed by six admissions marketing practitioners. This version responds to their feedback: it shows its working, connects to the ad platforms institutions already use, and adds consent, age routing and human sign-off.
